@@ -1,0 +1,5 @@
+{
+  "name": "Outflow - Money Given Tracker",
+  "description": "Track money you lend, gift, or pay to others. Features AI-powered transaction parsing and repayment reminders.",
+  "requestFramePermissions": []
+}

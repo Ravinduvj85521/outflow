@@ -1,0 +1,23 @@
+{
+  "name": "Outflow - Money Tracker",
+  "short_name": "Outflow",
+  "description": "Track money you give out to others easily.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "https://api.iconify.design/lucide:wallet.svg?color=%2310b981",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://api.iconify.design/lucide:wallet.svg?color=%2310b981",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
